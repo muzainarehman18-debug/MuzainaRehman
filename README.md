@@ -6,7 +6,7 @@
 - 🌱 Currently learning: **Git, GitHub & Software Development**
 - 🎓 Certified in: **Git & GitHub Essentials Workshop by Tech IT Community**
 - 💬 Ask me about: **Version Control, VS Code & Collaborative Workflows**
-- 📫 Reach me at: email: muzainarehman18@gmail.com & LinkedIn Link: linkedin.com/in/muzaina-rehman0721
+- 📫 Reach me at: email: muzainarehman18@gmail.com & LinkedIn Link: https://www.linkedin.com/in/muzaina-rehman0721
 
 
 ---
